@@ -1,0 +1,25 @@
+{
+  "project": "Lab Equipment Booking System",
+  "variant": "C",
+  "data": {
+    "labels": [
+      "Week 1",
+      "Week 2",
+      "Week 3",
+      "Week 4",
+      "Week 5"
+    ],
+    "datasets": [
+      {
+        "label": "Booked lab hours",
+        "data": [
+          35,
+          60,
+          48,
+          78,
+          65
+        ]
+      }
+    ]
+  }
+}
