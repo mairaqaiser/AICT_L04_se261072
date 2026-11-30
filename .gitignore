@@ -1,0 +1,4 @@
+# Text to put in your .gitignore file
+*.tmp
+~$*
+.DS_Store
